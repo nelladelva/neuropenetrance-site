@@ -55,7 +55,7 @@ p { margin: 0 0 1em; }
 .site-header { position: sticky; top: 0; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 50; }
 .header-inner { display: flex; align-items: center; gap: 20px; min-height: 70px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: var(--navy); margin-right: auto; }
-.brand-icon { width: 36px; height: 28px; }
+.brand-icon { width: 40px; height: 40px; margin: -4px 0; }
 .brand-name { font-weight: 800; font-size: 19px; letter-spacing: -.02em; }
 .brand-name span { color: var(--teal); }
 .primary-nav { display: flex; align-items: center; gap: 18px; }
@@ -216,6 +216,9 @@ textarea { min-height: 130px; resize: vertical; }
 .site-footer a:hover { color: #fff; text-decoration: underline; }
 .brand-footer .brand-name { color: #fff; }
 .brand-footer .brand-name span { color: #5FC4CC; }
+.brand-footer .np-core { fill: #fff; }
+.brand-footer .np-accent { fill: #5FC4CC; }
+.brand-footer .np-accent-stroke { stroke: #5FC4CC; }
 .footer-base { border-top: 1px solid rgba(255,255,255,.12); padding: 16px 24px 28px; font-size: 13px; color: #8FA6BA; }
 @media (max-width: 760px) { .footer-inner { grid-template-columns: 1fr; } }
 

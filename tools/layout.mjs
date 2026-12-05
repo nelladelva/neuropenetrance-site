@@ -4,12 +4,12 @@ const NAV = ['platform', 'evidence', 'partners', 'research', 'science', 'team'];
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 export const pageUrl = (lang, slug) => `${SITE}/${lang === 'de' ? 'de/' : ''}${slug === 'index' ? '' : `${slug}.html`}`;
 
-export const LOGO = `<svg class="brand-icon" viewBox="0 0 44 34" fill="none" aria-hidden="true">
-  <path d="M7 17 H17" stroke="#0D2438" stroke-width="3.4" stroke-linecap="round"/>
-  <path d="M16 17 C21 17, 23 10, 29 8" stroke="#0B6E79" stroke-width="3.4" stroke-linecap="round"/>
-  <path d="M16 17 C21 17, 23 24, 29 26" stroke="#8FA6BA" stroke-width="3.4" stroke-linecap="round"/>
-  <circle cx="6" cy="17" r="5" fill="#0D2438"/><circle cx="32.5" cy="7" r="5" fill="#0B6E79"/>
-  <circle cx="33" cy="26.5" r="3.6" stroke="#8FA6BA" stroke-width="2.8"/></svg>`;
+export const LOGO = `<svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <path class="np-line" d="M8 24 H26 M38 24 H56" stroke="#8FA6BA" stroke-width="3.2" stroke-linecap="round"/>
+  <path class="np-line" d="M27.5 44 L17 31 M36.5 44 L47 31" stroke="#8FA6BA" stroke-width="3.6" stroke-linecap="round"/>
+  <path class="np-accent-stroke" d="M32 42 V15" stroke="#0B6E79" stroke-width="3.8" stroke-linecap="round"/>
+  <circle class="np-accent" cx="32" cy="10.5" r="5.6" fill="#0B6E79"/>
+  <circle class="np-core" cx="32" cy="50" r="8" fill="#0D2438"/></svg>`;
 
 /** Wraps a page body fragment in the shared head, header and footer. */
 export function renderPage({ lang, slug, title, description, body }) {
@@ -38,6 +38,7 @@ export function renderPage({ lang, slug, title, description, body }) {
 <meta property="og:locale" content="${lang === 'de' ? 'de_DE' : 'en_GB'}">
 <meta name="theme-color" content="#0D2438">
 <link rel="icon" href="${up}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${up}assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="${up}assets/css/site.css">
 </head>
 <body>
