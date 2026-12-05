@@ -49,14 +49,14 @@ test('impressum is complete', () => {
   for (const p of ['de/impressum.html', 'impressum.html']) {
     const h = read(p);
     const t = textOf(mainOf(h));
-    for (const s of ['Nella Christie Delva', 'Holzmarktstraße 73', '10179 Berlin', 'partnerships@neuropenetrance.com']) assert.ok(t.includes(s), `${p}: ${s}`);
+    for (const s of ['Nella Christie Delva', 'Siemens-Halske-Ring 2', '03046 Cottbus', 'partnerships@neuropenetrance.com']) assert.ok(t.includes(s), `${p}: ${s}`);
     assert.ok(!/\[[^\]]*(name|Straße|Street|PLZ|Postcode)[^\]]*\]/i.test(t), `${p}: no placeholders left`);
     assert.doesNotMatch(h, /class="todo-note"/, `${p}: no to-do note`);
   }
   assert.ok(textOf(mainOf(read('de/impressum.html'))).includes('Angaben gemäß § 5 DDG'));
   for (const p of ['datenschutz.html', 'de/datenschutz.html']) {
     const d = textOf(mainOf(read(p)));
-    assert.ok(d.includes('Nella Christie Delva') && d.includes('Holzmarktstraße 73, 10179 Berlin'), `${p} controller address`);
+    assert.ok(d.includes('Nella Christie Delva') && d.includes('Siemens-Halske-Ring 2, 03046 Cottbus'), `${p} controller address`);
     assert.ok(!/\[(Straße|Street|PLZ|Postcode)/.test(d), `${p}: no address placeholders`);
   }
 });
