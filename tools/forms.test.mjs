@@ -33,10 +33,10 @@ for (const page of ['research.html', 'de/research.html']) {
     for (const acc of ['GSE98793', 'GSE19738', 'GSE251778', 'GSE46743', 'GSE247998', 'GSE185855', 'GSE76826', 'GSE52790']) {
       assert.match(main, new RegExp(`acc=${acc}`), acc);
     }
-    assert.match(main, /github\.com\/nelladelva\/neuropenetrance_app/);
+    assert.doesNotMatch(main, /github\.com\/nelladelva\/neuropenetrance_app/);
     assert.match(main, /href="evidence\.html/);
     const text = textOf(main);
-    assert.ok(text.includes(page.startsWith('de/') ? 'auf Anfrage' : 'available on request'));
+    assert.ok(text.includes(page.startsWith('de/') ? 'Vertraulichkeitsvereinbarung' : 'confidentiality agreement'));
     assert.ok(text.includes(page.startsWith('de/') ? 'Zitieren' : 'How to cite'));
   });
 }
