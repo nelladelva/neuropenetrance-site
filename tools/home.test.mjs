@@ -8,7 +8,7 @@ test('home leads with Engine 2 and both paths', () => {
   assert.ok(text.includes('Find which patients carry the biology that matters, from a blood sample.'));
   assert.match(mainOf(h), /href="partners\.html/);
   assert.match(mainOf(h), /href="research\.html/);
-  for (const s of ['8', '779', '8 / 8', 'EU', 'RUO']) assert.ok(text.includes(s), `trust strip: ${s}`);
+  for (const s of ['51', '7,514', '15', 'EU', 'RUO']) assert.ok(text.includes(s), `trust strip: ${s}`);
   assert.ok(text.includes('Engine 1'));
   assert.ok(/RNA/.test(text), 'says what we analyse');
 });
